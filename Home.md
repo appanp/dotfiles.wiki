@@ -2,5 +2,12 @@
 
 List of directories to be backed-up:
 
-[x] Browser data
-[x] 
+- [ ] Browser data - history, bookmarks & passwords
+- [ ] E-mail local folders incl. inbox
+- [ ] Git repos
+- [x] e-Books
+- [ ] Personal folder
+- [ ] List of installed applications
+- [ ] List of installed application via Nuget
+- [ ] dotfiles in home as zip file (remove .nvm)
+
